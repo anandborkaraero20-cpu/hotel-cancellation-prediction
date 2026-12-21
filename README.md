@@ -69,4 +69,4 @@ Antonio, N., de Almeida, A. and Nunes, L. (2019) 'Hotel booking demand datasets'
 
 ## Author
 
-Anand Surendra Borkar, [GitHub](https://github.com/anandborkaraero20-cpu), [LinkedIn](https://www.linkedin.com/in/anand-borkar-19567472)
+Anand Surendra Borkar, [GitHub](https://github.com/anandborkaraero20-cpu), [LinkedIn](https://www.linkedin.com/in/anand-surendra-borkar-19567472)
